@@ -431,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/StezX433/LeetCode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/StezX433/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/StezX433/LeetCode/tree/master/0509-fibonacci-number) |
+| [0866-prime-palindrome](https://github.com/StezX433/LeetCode/tree/master/0866-prime-palindrome) |
 | [1248-count-number-of-nice-subarrays](https://github.com/StezX433/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1447-simplified-fractions](https://github.com/StezX433/LeetCode/tree/master/1447-simplified-fractions) |
 | [2427-number-of-common-factors](https://github.com/StezX433/LeetCode/tree/master/2427-number-of-common-factors) |
@@ -732,6 +733,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/StezX433/LeetCode/tree/master/0204-count-primes) |
+| [0866-prime-palindrome](https://github.com/StezX433/LeetCode/tree/master/0866-prime-palindrome) |
 | [1447-simplified-fractions](https://github.com/StezX433/LeetCode/tree/master/1447-simplified-fractions) |
 | [2427-number-of-common-factors](https://github.com/StezX433/LeetCode/tree/master/2427-number-of-common-factors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/StezX433/LeetCode/tree/master/2523-closest-prime-numbers-in-range) |
@@ -739,6 +741,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/StezX433/LeetCode/tree/master/0204-count-primes) |
+| [0866-prime-palindrome](https://github.com/StezX433/LeetCode/tree/master/0866-prime-palindrome) |
 | [2523-closest-prime-numbers-in-range](https://github.com/StezX433/LeetCode/tree/master/2523-closest-prime-numbers-in-range) |
 ## Sieve Theory
 |  |
