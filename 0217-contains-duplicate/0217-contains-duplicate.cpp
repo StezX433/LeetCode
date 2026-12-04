@@ -2,11 +2,11 @@ class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
         unordered_map<int,int> seen;
-        for (auto x : nums){
-            seen[x]++;
+        for (auto n : nums){
+            seen[n]++;
         }
-        for (auto x : seen){
-            if (x.second > 1){
+        for (auto ch : seen){
+            if (ch.second > 1){
                 return true;
             }
         }
