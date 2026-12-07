@@ -1,9 +1,4 @@
 
-/**
- * Forward declaration of guess API.
- * int guess(int num);
- */
-
 class Solution {
 public:
     int guessNumber(int n) {
