@@ -1,17 +1,23 @@
+
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
         int left = 0;
+        int right = nums.size() - 1;
 
-        if (nums.size()<=2){
-            return nums[0];
-        }
-        for (int right = 1; right < nums.size();right+=2){
-            if (nums[left]!=nums[right]){
-                return nums[left];
+        while (left < right) {
+            int mid = left + (right - left) / 2;
+
+            if (mid % 2 == 1) {
+                mid--;
             }
 
-            left+=2;
+            if (nums[mid] == nums[mid + 1]) {
+                left = mid + 2;
+            }
+            else {
+                right = mid;
+            }
         }
 
         return nums[left];
