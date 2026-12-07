@@ -2,6 +2,21 @@
 class Solution {
 public:
     int arrangeCoins(int n) {
-        return (int)((sqrt(1.0 + 8.0 * n) - 1) / 2);
+        long long low = 0, high = n;
+
+        while (low <= high) {
+            long long mid = low + (high - low) / 2;
+
+            long long coins = mid * (mid + 1) / 2;
+
+            if (coins <= n) {
+                low = mid + 1;
+            }
+            else {
+                high = mid - 1;
+            }
+        }
+
+        return high;
     }
 };
