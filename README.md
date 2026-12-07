@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/StezX433/LeetCode/tree/master/2418-sort-the-people) |
 | [2460-apply-operations-to-an-array](https://github.com/StezX433/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/StezX433/LeetCode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2594-minimum-time-to-repair-cars](https://github.com/StezX433/LeetCode/tree/master/2594-minimum-time-to-repair-cars) |
 | [2678-number-of-senior-citizens](https://github.com/StezX433/LeetCode/tree/master/2678-number-of-senior-citizens) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/StezX433/LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/StezX433/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2187-minimum-time-to-complete-trips](https://github.com/StezX433/LeetCode/tree/master/2187-minimum-time-to-complete-trips) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/StezX433/LeetCode/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/StezX433/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2594-minimum-time-to-repair-cars](https://github.com/StezX433/LeetCode/tree/master/2594-minimum-time-to-repair-cars) |
 ## String
 |  |
 | ------- |
