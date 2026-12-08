@@ -560,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/StezX433/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/StezX433/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/StezX433/LeetCode/tree/master/0547-number-of-provinces) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/StezX433/LeetCode/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1267-count-servers-that-communicate](https://github.com/StezX433/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/StezX433/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/StezX433/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -583,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/StezX433/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/StezX433/LeetCode/tree/master/0079-word-search) |
 | [0113-path-sum-ii](https://github.com/StezX433/LeetCode/tree/master/0113-path-sum-ii) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/StezX433/LeetCode/tree/master/0967-numbers-with-same-consecutive-differences) |
 ## Recursion
 |  |
 | ------- |
