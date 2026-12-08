@@ -2,22 +2,19 @@ class Solution {
 public:
     int minSubArrayLen(int target, vector<int>& nums) {
         int left = 0;
+        int len = INT_MAX;
         int sum = 0;
-        int count = INT_MAX;
         
-        for (int right =0; right < nums.size() ; right++){
-            sum+=nums[right];
-            while(sum>=target){
-                count=min(count,right-left+1);
-                sum-=nums[left];
+        for (int right = 0; right < nums.size(); right++) {
+            sum += nums[right];
+            
+            while (sum >= target) { // Shrink as much as possible
+                len = min(len, right - left + 1);
+                sum -= nums[left];
                 left++;
             }
         }
-        if (count == INT_MAX)
-            return 0;
-
-
-        return count;
-
+        
+        return len == INT_MAX ? 0 : len; // Return 0 if no valid subarray was found
     }
 };
