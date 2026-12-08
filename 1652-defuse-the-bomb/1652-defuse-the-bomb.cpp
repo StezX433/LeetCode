@@ -1,36 +1,32 @@
 class Solution {
 public:
     vector<int> decrypt(vector<int>& code, int k) {
-
         int n = code.size();
-        vector<int> ans;
-
+        vector<int> res(n, 0);
+        
         if (k == 0) {
-            return vector<int>(n, 0);
+            return res;
         }
-
+        
+        int start = 1, end = k;
+        if (k < 0) {
+            start = n + k;
+            end = n - 1;
+        }
+        
+        int windowSum = 0;
+        for (int i = start; i <= end; i++) {
+            windowSum += code[i % n];
+        }
+        
         for (int i = 0; i < n; i++) {
-
-            int sum = 0;
-
-            if (k > 0) {
-
-                // Next k elements
-                for (int j = 1; j <= k; j++) {
-                    sum += code[(i + j) % n];
-                }
-
-            } else {
-
-                // Previous -k elements
-                for (int j = 1; j <= -k; j++) {
-                    sum += code[(i - j + n) % n];
-                }
-            }
-
-            ans.push_back(sum);
+            res[i] = windowSum;
+            windowSum -= code[start % n];
+            windowSum += code[(end + 1) % n];
+            start++;
+            end++;
         }
-
-        return ans;
+        
+        return res;
     }
 };
