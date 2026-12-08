@@ -1,19 +1,19 @@
-
 class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
-        unordered_map<int, int> seen;
+        int left = 0 ;
+        int right = numbers.size()-1;
+        while (left<right){
 
-        for (int i = 0; i < numbers.size(); i++) {
-            int complement = target - numbers[i];
-
-            if (seen.count(complement)) {
-                return {seen[complement] + 1, i + 1};
+            if ((numbers[right]+numbers[left])==target){ 
+                return {left+1,right+1};
+        
+            }else if (numbers[right]+numbers[left]>target){
+                right--;
+            }else{
+                left++;
             }
-
-            seen[numbers[i]] = i;
         }
-
         return {};
     }
 };
