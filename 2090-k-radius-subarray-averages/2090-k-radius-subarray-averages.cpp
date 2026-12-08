@@ -2,30 +2,28 @@ class Solution {
 public:
     vector<int> getAverages(vector<int>& nums, int k) {
         int n = nums.size();
-        vector<int> ans(n, -1);
-
-        if (k == 0) return nums;
-
-        int window = 2 * k + 1;
-
-        if (window > n) return ans;
-
-        long long sum = 0;
-
-        for (int i = 0; i < window; i++) {
-            sum += nums[i];
+        vector<int> avgs(n, -1);
+        
+        int windowSize = 2 * k + 1;
+        if (n < windowSize) {
+            return avgs;
         }
-
-        ans[k] = sum / window;
-
-        for (int right = window; right < n; right++) {
-            sum -= nums[right - window];
-            sum += nums[right];
-
-            int center = right - k;
-            ans[center] = sum / window;
+        
+        // Use long long to avoid signed integer overflow on large inputs
+        long long windowSum = 0;
+        for (int i = 0; i < windowSize; i++) {
+            windowSum += nums[i];
         }
-
-        return ans;
+        
+        // The center of the first window [0 ... 2k] is index k
+        avgs[k] = windowSum / windowSize;
+        
+        // Slide the window across the rest of the array
+        for (int i = windowSize; i < n; i++) {
+            windowSum += nums[i] - nums[i - windowSize];
+            avgs[i - k] = windowSum / windowSize;
+        }
+        
+        return avgs;
     }
 };
