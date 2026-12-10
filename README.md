@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/StezX433/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/StezX433/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1095-find-in-mountain-array](https://github.com/StezX433/LeetCode/tree/master/1095-find-in-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/StezX433/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/StezX433/LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/StezX433/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
@@ -478,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/StezX433/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/StezX433/LeetCode/tree/master/0509-fibonacci-number) |
 | [0866-prime-palindrome](https://github.com/StezX433/LeetCode/tree/master/0866-prime-palindrome) |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/StezX433/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1447-simplified-fractions](https://github.com/StezX433/LeetCode/tree/master/1447-simplified-fractions) |
 | [2427-number-of-common-factors](https://github.com/StezX433/LeetCode/tree/master/2427-number-of-common-factors) |
@@ -796,6 +798,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/StezX433/LeetCode/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/StezX433/LeetCode/tree/master/0866-prime-palindrome) |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/StezX433/LeetCode/tree/master/1447-simplified-fractions) |
 | [2427-number-of-common-factors](https://github.com/StezX433/LeetCode/tree/master/2427-number-of-common-factors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/StezX433/LeetCode/tree/master/2523-closest-prime-numbers-in-range) |
@@ -819,6 +822,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/StezX433/LeetCode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -838,11 +842,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/StezX433/LeetCode/tree/master/1447-simplified-fractions) |
 | [2427-number-of-common-factors](https://github.com/StezX433/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/StezX433/LeetCode/tree/master/1447-simplified-fractions) |
 | [2427-number-of-common-factors](https://github.com/StezX433/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Binary Indexed Tree
@@ -857,4 +863,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/StezX433/LeetCode/tree/master/0069-sqrtx) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/StezX433/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
